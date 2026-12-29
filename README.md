@@ -1,1 +1,1 @@
-<img width="480" height="272" alt="giphy" src="https://github.com/user-attachments/assets/5b899020-a014-4efe-bc4b-e35acb990aa8" />
+<img src="assets/animasi.gif" alt="https://i0.wp.com/media1.giphy.com/media/siCRldvfdu3Ic/giphy.gif" width="100%" />
